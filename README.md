@@ -47,19 +47,3 @@ bundle exec jekyll serve
 
 Then open http://localhost:4000. The `Gemfile` pins the same Jekyll version GitHub Pages uses.
 
-## Publishing
-
-**As a prototype in its own repo:** push this folder to a new repo (e.g. `phyloworks/lab-site-prototype`),
-set `baseurl: "/lab-site-prototype"` in `_config.yml`, then in the repo's
-Settings → Pages choose "Deploy from a branch", `main`, `/ (root)`.
-It will be at `https://phyloworks.github.io/lab-site-prototype/`.
-
-**To replace phyloworks.org:** set `baseurl: ""`, add a `CNAME` file containing `phyloworks.org`,
-and replace the contents of `phyloworks.github.io` with this repo.
-Turn on "Enforce HTTPS" in Settings → Pages.
-
-## How it's built
-
-- `_layouts/default.html`: the page shell (menu, footer). `_layouts/home.html`: the home page.
-- `_includes/`: reusable pieces (menu, footer, person card, publication entry).
-- No Bootstrap or jQuery. One stylesheet (`assets/css/style.css`) and a few lines of JavaScript for the mobile menu.
