@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Home
-eyebrow: Ecology, Evolution & Organismal Biology · Iowa State University
+eyebrow: Ecology, Evolution, & Organismal Biology · Iowa State University
 heading: Statistical & Computational Phylogenetics Lab
 hero_image: /images/front5.png
 
