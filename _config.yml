@@ -1,0 +1,36 @@
+# Site-wide settings. After editing this file, restart `jekyll serve` to see changes.
+
+title: Heath Lab
+brand: Heath Lab @ ISU
+description: Statistical & Computational Phylogenetics, Ecology, Evolution & Organismal Biology, Iowa State University
+
+# While this prototype lives at https://<user>.github.io/<repo-name>/, set baseurl to
+# "/<repo-name>". When it replaces phyloworks.org, set baseurl to "" and add a CNAME file.
+url: "https://phyloworks.org"
+baseurl: ""
+
+google_scholar: http://scholar.google.com/citations?user=Pp9ihYsAAAAJ&hl=en
+slideshare: http://www.slideshare.net/trayc7
+repo: https://github.com/phyloworks/phyloworks.github.io
+
+# Lets old page addresses forward to new ones (see redirect_from in resources/join.md)
+plugins:
+  - jekyll-redirect-from
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# Every page uses the "default" layout unless it says otherwise.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

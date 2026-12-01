@@ -1,0 +1,91 @@
+# Lab members shown on the People page.
+#
+# To add someone, copy an entry, paste it where you want them to appear, and edit it.
+# Put their photo (square works best) in the /images/ folder.
+# Every field except name is optional; leave out any you don't need.
+#   name, role, photo, website (makes their name a link),
+#   email, github (username), bluesky (handle), cv (link to a PDF)
+#
+# To move someone to alumni, delete their entry under "current" and add a line
+# under the right group in "alumni" below.
+
+current:
+  - name: Tracy Heath, PhD
+    role: Principal Investigator
+    photo: /images/tracy-headshot.jpg
+    email: phylo@iastate.edu
+    github: trayc7
+    bluesky: trayc7.bsky.social
+    cv: /assets/Heath_CV_web.pdf
+
+  - name: Bruno Petrucci
+    role: EEB PhD Student
+    photo: /images/bruno.jpg
+    website: https://brpetrucci.github.io
+    email: petrucci@iastate.edu
+    github: brpetrucci
+    bluesky: brpetrucci.bsky.social
+
+  - name: Sigournie Brock
+    role: BCB PhD Student
+    photo: /images/sigournie.jpg
+    email: srbrock@iastate.edu
+    github: sigibrock
+    bluesky: sigournie.bsky.social
+
+  - name: Sejal Sharma
+    role: Undergraduate Researcher
+    photo: /images/sejal.jpg
+    github: Sejal124
+
+  - name: June Walker, PhD
+    role: Research Associate
+    photo: /images/trilobite.jpg
+    github: milliescient
+
+# Alumni: each group gets its own heading.
+#   name, website (optional), now (where they are now, optional)
+alumni:
+  - group: Graduate Students
+    members:
+      - name: Joshua Justison, PhD
+        website: https://github.com/jjustison
+        now: Postdoctoral Researcher, University of Wisconsin, Madison
+      - name: Wade Dismukes, PhD
+        website: https://wadedismukes.github.io/
+        now: Technical Solutions Engineer, Epic Systems
+      - name: Kevin Quinteros, PhD
+        website: https://scholar.google.com/citations?user=hoy1TEUAAAAJ&hl=en
+        now: Postdoctoral Researcher, University of Maryland
+
+  - group: Postdocs
+    members:
+      - name: June Walker, PhD
+        now: Software Developer
+      - name: Jordan Satler, PhD
+        website: https://jordansatler.github.io
+        now: Genomics Data Scientist, Nationwide Children's Hospital
+      - name: Joëlle Barido-Sottani, PhD
+        website: https://bjoelle.github.io/
+        now: CNRS Researcher, Institute of Biology, ENS Ulm
+      - name: Dagmara Żyła, PhD
+        website: https://www.zylalab.com/home
+        now: Coleoptera Curator in the Leibniz Institute of the Analysis of Biodiversity Change, Zoological Museum Hamburg, Germany
+      - name: J.C. Buckner, PhD
+        website: https://black2nature.weebly.com/
+        now: Assistant Professor, Department of Biology, University of Texas at Arlington
+      - name: April Wright, PhD
+        website: https://wright-lab.com
+        now: Associate Professor, Southeastern Louisiana University; NSF Program Officer
+      - name: Michael Landis, PhD
+        website: http://mlandis.github.io/
+        now: Associate Professor, Washington University in St. Louis
+
+  - group: Undergraduate Researchers
+    members:
+      - name: Lorenzo Chavarria
+      - name: William Mejía
+      - name: Patrick Mendoza
+      - name: Andre Flores
+      - name: Krishna Gandikota
+      - name: Kelly Schiro

@@ -1,0 +1,240 @@
+# Lab publications, newest first. They appear on the page in this order.
+#
+# To add a paper, copy an entry below, paste it at the top, and edit it.
+#   authors:  Markdown. Put lab members in **bold**.
+#   title:    No period at the end; the page adds it.
+#   url:      Link for the title (usually the DOI link). Optional.
+#   venue:    Journal, volume:pages. Markdown, so *italics* work.
+# Optional extra:
+#   note:     Any extra text, in Markdown (e.g. press coverage)
+# For an unusual reference (book chapter, etc.) you can skip the fields above
+# and write the whole thing yourself as  citation: "..."  (Markdown) plus year.
+
+- year: 2026
+  authors: "Chatterji, **Heath**, James, Hofman, Sorenson, **Buckner**"
+  title: Dietary specialization drives adaptation, convergence, and integration across the cranial and appendicular skeleton in Waterfowl (Anseriformes)
+  url: "https://doi.org/10.1093/sysbio/syag020"
+  venue: "*Systematic Biology*, doi:10.1093/sysbio/syag020"
+
+- year: 2025
+  authors: "Fauskee, Kuo, **Heath**, Xie, Pryer"
+  title: Comparative phylogenetic analyses of RNA editing in fern plastomes suggest possible adaptive innovations
+  url: "https://doi.org/10.1111/nph.70244"
+  venue: "*New Phytologist*, 274:2945–2963"
+
+- year: 2025
+  authors: "**do Rosario Petrucci**, May, **Heath**"
+  title: Fossils improve extinction-rate estimates under state-dependent diversification models
+  url: "https://doi.org/10.1098/rstb.2023.0313"
+  venue: "*Philosophical Transactions of the Royal Society B*, 380:20230313"
+
+- year: 2025
+  authors: "Mulvey, Nikolic, Allen, **Heath**, Warnock"
+  title: "From fossils to phylogenies: exploring the integration of paleontological data into Bayesian phylogenetic inference"
+  url: "https://doi.org/10.1017/pab.2024.47"
+  venue: "*Paleobiology*, 51:214–236"
+
+- year: 2024
+  authors: "**Justison**, **Heath**"
+  title: Exploring the distribution of phylogenetic networks generated under a birth-death-hybridization process
+  url: "https://doi.org/10.18061/bssb.v2i3.9285"
+  venue: "*Bulletin of the Society of Systematic Biologists*, 2(3):9285"
+
+- year: 2023
+  authors: "**Justison**, Solís-Lemus, **Heath**"
+  title: "SiPhyNetwork: An R package for simulating phylogenetic networks"
+  url: "https://doi.org/10.1111/2041-210X.14116"
+  venue: "*Methods in Ecology and Evolution*, 14:1687–1698"
+
+- year: 2023
+  authors: "**Barido-Sottani**, **Żyła**, **Heath**"
+  title: Estimating the age of poorly dated fossil specimens and deposits using a total-evidence approach and the fossilized birth-death process
+  url: "https://doi.org/10.1093/sysbio/syac073"
+  venue: "*Systematic Biology*, 72:466–475"
+
+- year: 2023
+  authors: "Ksepka, Field, **Heath**, **Pett**, Thomas, Giovanardi, Tennyson"
+  title: Largest-known fossil penguin provides insight into the early evolution of sphenisciform body size and flipper anatomy
+  url: "https://doi.org/10.1017/jpa.2022.88"
+  venue: "*Journal of Paleontology*, 97:434–453"
+  note: "See feature in *The New York Times*: [The Biggest Penguin That Ever Existed Was a ‘Monster Bird’](https://www.nytimes.com/2023/02/08/science/giant-penguin-fossil.html)"
+
+- year: 2023
+  authors: "**Satler**, Herre, **Heath**, Machado, Gómez Zúñiga, Jandér, Eaton, Nason"
+  title: Pollinator and host sharing lead to hybridization and introgression in Panamanian free-standing figs, but not in their pollinator wasps
+  url: "https://doi.org/10.1002/ece3.9673"
+  venue: "*Ecology and Evolution*, 13:e9673"
+
+- year: 2022
+  authors: "**Dismukes**, Braga, Hembry, **Heath**, Landis"
+  title: Cophylogenetic methods to untangle the evolutionary history of ecological interactions
+  url: "https://doi.org/10.1146/annurev-ecolsys-102320-112823"
+  venue: "*Annual Review of Ecology, Evolution, and Systematics*, 53:275–298"
+
+- year: 2022
+  authors: "Cole, Zhou, Fang, Pan, Ksepka, Fiddaman, Emerling, Thomas, Bi, Fang, Ellegaard, Feng, Smith, **Heath**, Tennyson, García Borboroglu, Wood, Hadden, Grosser, Bost, Cherel, Mattern, Hart, Sinding, Shepherd, Phillips, Quillfeldt, Masello, Bouzat, Ryan, Thompson, Ellenberg, Dann, Miller, Boersma, Zhao, Gilbert, Yang, Zhang, Zhang"
+  title: Genomic insights into the secondary aquatic transition of penguins
+  url: "https://doi.org/10.1038/s41467-022-31508-9"
+  venue: "*Nature Communications*, 13:3912"
+
+- year: 2022
+  authors: "**Barido-Sottani**, **Justison**, Borges, Brown, **Dismukes**, **do Rosario Petrucci**, Guimarães Fabreti, Höhna, Landis, Lewis, May, Mendes, **Pett**, Redelings, Tribble, Wright, Zenil-Ferguson, **Heath**"
+  title: Lessons learned from organizing and teaching virtual phylogenetics workshops
+  url: "https://doi.org/10.18061/bssb.v1i2.8425"
+  venue: "*Bulletin of the Society of Systematic Biologists*, 1(2):8425"
+
+- year: 2022
+  authors: "**Satler**, Herre, **Heath**, Machado, Gómez Zúñiga, Nason"
+  title: Genome-wide sequence data show no evidence of hybridization and introgression among pollinator wasps associated with a community of Panamanian strangler figs
+  url: "https://doi.org/10.1111/mec.16373"
+  venue: "*Molecular Ecology*, 31:2106–2123"
+
+- year: 2021
+  authors: "**Dismukes**, **Heath**"
+  title: "treeducken: an R package for simulating cophylogenetic systems"
+  url: "https://doi.org/10.1111/2041-210X.13625"
+  venue: "*Methods in Ecology and Evolution*, 12:1358–1364"
+
+- year: 2021
+  authors: "**Żyła**, Bogri, **Heath**, Solodovnikov"
+  title: "Total-evidence analysis resolves the phylogenetic position of an enigmatic group of Paederinae rove beetles (Coleoptera: Staphylinidae)"
+  url: "https://doi.org/10.1016/j.ympev.2020.107059"
+  venue: "*Molecular Phylogenetics and Evolution*, 157:107059"
+
+- year: 2020
+  authors: "Thomas, Tennyson, Scofield, **Heath**, **Pett**, Ksepka"
+  title: Ancient crested penguin constrains timing of recruitment into seabird hotspot
+  url: "https://doi.org/10.1098/rspb.2020.1497"
+  venue: "*Proceedings of the Royal Society B*, 287:20201497"
+
+- year: 2020
+  authors: "**Pett**, **Heath**"
+  title: Inferring the timescale of phylogenetic trees from fossil data
+  url: "https://hal.science/hal-02536361"
+  venue: "In: Scornavacca, Delsuc, Galtier (eds.), *Phylogenetics in the Genomic Era*, pp. 5.1:1–5.1:18 (open-access book)"
+
+- year: 2020
+  authors: "**Barido-Sottani**, **Justison**, **Wright**, Warnock, **Pett**, **Heath**"
+  title: Estimating a time-calibrated phylogeny of fossil and extant taxa using RevBayes
+  url: "https://hal.science/hal-02536394"
+  venue: "In: Scornavacca, Delsuc, Galtier (eds.), *Phylogenetics in the Genomic Era*, pp. 5.2:1–5.2:23 (open-access book)"
+
+- year: 2020
+  authors: "Warnock, **Heath**, Stadler"
+  title: Assessing the impact of incomplete species sampling on estimates of speciation and extinction rates
+  url: "https://doi.org/10.1017/pab.2020.12"
+  venue: "*Paleobiology*, 46:137–157"
+
+- year: 2019
+  authors: "**Satler**, Herre, Eaton, Machado, **Heath**, Nason"
+  title: Inferring processes of coevolutionary diversification in a community of Panamanian strangler figs and associated pollinating wasps
+  url: "https://doi.org/10.1111/evo.13809"
+  venue: "*Evolution*, 73:2295–2311"
+
+- year: 2018
+  authors: "Stadler, Gavryushkina, Warnock, Drummond, **Heath**"
+  title: The fossilized birth-death model for the analysis of stratigraphic range data under different speciation modes
+  url: "https://doi.org/10.1016/j.jtbi.2018.03.005"
+  venue: "*Journal of Theoretical Biology*, 447:41–55"
+
+- year: 2018
+  authors: "Barido-Sottani, Bošková, du Plessis, Kühnert, Magnus, Mitov, Müller, Pečerska, Rasmussen, Zhang, Drummond, **Heath**, Pybus, Vaughan, Stadler"
+  title: Taming the BEAST – A community teaching material resource for BEAST 2
+  url: "https://doi.org/10.1093/sysbio/syx060"
+  venue: "*Systematic Biology*, 67(1):170–174"
+
+- year: 2017
+  authors: "Höhna, Landis, **Heath**"
+  title: Phylogenetic Inference Using RevBayes
+  url: "https://doi.org/10.1002/cpbi.22"
+  venue: "*Current Protocols in Bioinformatics*, 57:6.16.1–6.16.34"
+
+- year: 2017
+  authors: "Gavryushkina, **Heath**, Ksepka, Stadler, Welch, Drummond"
+  title: Bayesian total evidence dating reveals the recent crown radiation of penguins
+  url: "https://doi.org/10.1093/sysbio/syw060"
+  venue: "*Systematic Biology*, 66(1):57–73"
+
+- year: 2016
+  authors: "Höhna, Landis, **Heath**, Boussau, Lartillot, Moore, Huelsenbeck, Ronquist"
+  title: "RevBayes: Bayesian phylogenetic inference using graphical models and an interactive model-specification language"
+  url: "https://doi.org/10.1093/sysbio/syw021"
+  venue: "*Systematic Biology*, 65:726–736"
+
+- year: 2016
+  authors: "Zhang, Stadler, Klopfstein, **Heath**, Ronquist"
+  title: Total-evidence dating under the fossilized birth-death process
+  url: "https://doi.org/10.1093/sysbio/syv080"
+  venue: "*Systematic Biology*, 65:228–249"
+
+- year: 2014
+  authors: "Cook, Edwards, Lacey, Guralnick, Soltis, Soltis, Welch, Bell, Galbreath, Himes, Allen, **Heath**, Carnaval, Cooper, Liu, Hanken, Ickert-Bond"
+  title: Natural history collections as emerging resources for innovative education
+  url: "https://doi.org/10.1093/biosci/biu096"
+  venue: "*BioScience*, 64:725–734"
+
+- year: 2014
+  authors: "**Heath**, Huelsenbeck, Stadler"
+  title: The fossilized birth-death process for coherent calibration of divergence-time estimates
+  url: "https://doi.org/10.1073/pnas.1319091111"
+  venue: "*Proceedings of the National Academy of Sciences*, 111(29):E2957–E2966"
+
+- year: 2014
+  authors: "Höhna, **Heath**, Boussau, Landis, Ronquist, Huelsenbeck"
+  title: Probabilistic graphical model representation in phylogenetics
+  url: "https://doi.org/10.1093/sysbio/syu039"
+  venue: "*Systematic Biology*, 63:753–771"
+
+- year: 2014
+  authors: "**Heath**, Moore"
+  title: Bayesian inference of species divergence times
+  venue: "In: Chen, Kuo, Lewis (eds.), [*Bayesian Phylogenetics: Methods, Algorithms, and Applications*](https://www.routledge.com/Bayesian-Phylogenetics-Methods-Algorithms-and-Applications/Chen-Kuo-Lewis/p/book/9781466500792), Chapman & Hall/CRC"
+  note: Invited book chapter; email the authors for a PDF.
+
+- year: 2013
+  authors: "Stoltzfus, Lapp, Matasci, Deus, Sidlauskas, Zmasek, Vaidya, Pontelli, Cranston, Vos, Webb, Harmon, Pirrung, O'Meara, Pennell, Mirarab, Rosenberg, Balhoff, Bik, **Heath**, Midford, Brown, McTavish, Sukumaran, Westneat, Alfaro, Steele, Jordan"
+  title: "Phylotastic! Making tree-of-life knowledge accessible, reusable and convenient"
+  url: "https://doi.org/10.1186/1471-2105-14-158"
+  venue: "*BMC Bioinformatics*, 14:158"
+
+- year: 2013
+  authors: "Darriba, Aberer, Flouri, **Heath**, Izquierdo-Carrasco, Stamatakis"
+  title: Boosting the performance of Bayesian divergence time estimation with the Phylogenetic Likelihood Library
+  url: "https://ieeexplore.ieee.org/document/6650929"
+  venue: "*2013 IEEE International Symposium on Parallel & Distributed Processing, Workshops and PhD Forum*, Cambridge, MA, pp. 539–548 (peer-reviewed conference paper)"
+
+- year: 2012
+  authors: "**Heath**"
+  title: A hierarchical Bayesian model for calibrating estimates of species divergence times
+  url: "https://doi.org/10.1093/sysbio/sys032"
+  venue: "*Systematic Biology*, 61:793–809"
+
+- year: 2012
+  authors: "**Heath**, Holder, Huelsenbeck"
+  title: A Dirichlet process prior for estimating lineage-specific substitution rates
+  url: "https://doi.org/10.1093/molbev/msr255"
+  venue: "*Molecular Biology and Evolution*, 29:939–955"
+
+- year: 2008
+  authors: "**Heath**, Hedtke, Hillis"
+  title: Taxon sampling and the accuracy of phylogenetic analyses
+  url: "https://doi.org/10.3724/SP.J.1002.2008.08016"
+  venue: "*Journal of Systematics and Evolution*, 46:239–257"
+
+- year: 2008
+  authors: "**Heath**, Zwickl, Kim, Hillis"
+  title: Taxon sampling affects inferences of macroevolutionary processes from phylogenetic trees
+  url: "https://doi.org/10.1080/10635150701884640"
+  venue: "*Systematic Biology*, 57:160–166"
+
+- year: 2005
+  authors: "Hillis, **Heath**, St. John"
+  title: Analysis and visualization of tree space
+  url: "https://doi.org/10.1080/10635150590946961"
+  venue: "*Systematic Biology*, 54:471–482"
+
+- year: 2002
+  authors: "Wilcox, Zwickl, **Heath**, Hillis"
+  title: Phylogenetic relationships of the dwarf boas and a comparison of Bayesian and bootstrap measures of phylogenetic support
+  url: "https://doi.org/10.1016/S1055-7903(02)00244-0"
+  venue: "*Molecular Phylogenetics and Evolution*, 25:361–371"

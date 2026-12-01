@@ -1,0 +1,76 @@
+---
+layout: default
+---
+{% comment %}
+  The home page. All text, links, and images shown here come from index.md.
+{% endcomment %}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      {% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+      <h1>{{ page.heading }}</h1>
+      <div class="intro">
+        {{ content }}
+      </div>
+      <p class="hero-actions">
+        <a class="btn" href="{{ '/research.html' | relative_url }}">Our research</a>
+        <a class="btn btn-ghost" href="{{ '/resources/join.html' | relative_url }}">Join the lab</a>
+      </p>
+    </div>
+    <figure class="hero-art">
+      <img src="{{ page.hero_image | relative_url }}" alt="A time-calibrated phylogeny">
+    </figure>
+  </div>
+</section>
+
+<div class="wrap pi-row">
+  <section class="pi-card">
+    {% if page.pi.photo %}<img src="{{ page.pi.photo | relative_url }}" alt="{{ page.pi.name }}">{% endif %}
+    <div>
+      <p class="label">Principal Investigator</p>
+      <h2>{{ page.pi.name }}</h2>
+      <ul class="pi-positions">
+      {% for pos in page.pi.positions %}
+        <li>{{ pos | markdownify }}</li>
+      {% endfor %}
+      </ul>
+      <p class="chips">
+        <span class="person-links">
+          {% if page.pi.email %}<a href="mailto:{{ page.pi.email }}" title="Email {{ page.pi.email }}" aria-label="Email {{ page.pi.name }}">{% include icon.html name="email" %}</a>{% endif %}
+          {% if page.pi.github %}<a href="https://github.com/{{ page.pi.github }}" title="GitHub" aria-label="{{ page.pi.name }} on GitHub">{% include icon.html name="github" %}</a>{% endif %}
+        </span>
+        <a class="chip" href="{{ '/people.html' | relative_url }}">The whole lab &rarr;</a>
+      </p>
+    </div>
+  </section>
+  {% if page.lab_photo %}
+  <figure class="lab-photo">
+    <a href="{{ '/people.html' | relative_url }}" title="Meet the lab"><img src="{{ page.lab_photo | relative_url }}" alt="{{ page.lab_photo_caption }}. Go to the People page."></a>
+    {% if page.lab_photo_caption %}<figcaption>{{ page.lab_photo_caption }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+</div>
+
+<section class="wrap explore">
+  {% for card in page.explore %}
+  <a class="explore-card" href="{{ card.url | relative_url }}">
+    <h3>{{ card.title }}</h3>
+    <p>{{ card.text }}</p>
+    <span class="arrow" aria-hidden="true">&rarr;</span>
+  </a>
+  {% endfor %}
+</section>
+
+{% if page.recent_publications %}
+<section class="wrap recent">
+  <div class="section-head">
+    <h2>Recent publications</h2>
+    <a href="{{ '/publications.html' | relative_url }}">All publications &rarr;</a>
+  </div>
+  <ol class="pubs">
+  {% for p in site.data.publications limit: page.recent_publications %}
+    {% include publication.html pub=p %}
+  {% endfor %}
+  </ol>
+</section>
+{% endif %}

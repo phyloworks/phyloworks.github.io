@@ -1,0 +1,33 @@
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="brand" href="{{ '/' | relative_url }}">
+      {% include logo.svg %}
+      <span class="brand-text"><strong>Heath Lab</strong><small>Statistical &amp; Computational Phylogenetics</small></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav" class="site-nav">
+      <ul class="nav-main">
+      {% for item in site.data.navigation.main %}
+        {% if item.children %}
+        <li class="dropdown">
+          <button class="dropdown-toggle" aria-expanded="false">{{ item.title }}</button>
+          <ul class="dropdown-menu">
+          {% for child in item.children %}
+            {% if child.header %}
+            <li class="dropdown-header">{{ child.header }}</li>
+            {% else %}
+            <li><a href="{{ child.url | relative_url }}"{% if page.url == child.url %} class="active"{% endif %}>{{ child.title }}</a></li>
+            {% endif %}
+          {% endfor %}
+          </ul>
+        </li>
+        {% else %}
+        <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} class="active"{% endif %}>{{ item.title }}</a></li>
+        {% endif %}
+      {% endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>

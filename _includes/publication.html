@@ -1,0 +1,15 @@
+{% assign p = include.pub %}
+<li>
+  {% if p.citation %}
+    {{ p.citation | markdownify }}
+  {% else %}
+    <p class="pub-title">{% if p.url %}<a href="{{ p.url }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</p>
+    {% capture byline %}{{ p.authors }} · {{ p.venue }}, {{ p.year }}{% endcapture %}
+    <div class="pub-meta">{{ byline | markdownify }}</div>
+  {% endif %}
+  {% if p.note %}
+  <div class="pub-extras">
+    {% if p.note %}<div class="note">{{ p.note | markdownify }}</div>{% endif %}
+  </div>
+  {% endif %}
+</li>

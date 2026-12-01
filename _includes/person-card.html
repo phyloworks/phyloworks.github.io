@@ -1,0 +1,17 @@
+{% assign p = include.person %}
+<article class="person">
+  <div class="photo-wrap">
+    {% if p.photo %}<img src="{{ p.photo | relative_url }}" alt="{{ p.name }}" loading="lazy">{% endif %}
+  </div>
+  <div class="person-body">
+    <h3>{% if p.website %}<a href="{{ p.website }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
+    {% if p.role %}<p class="role">{{ p.role }}</p>{% endif %}
+    <p class="person-links">
+      {% if p.email %}<a href="mailto:{{ p.email }}" title="Email {{ p.email }}" aria-label="Email {{ p.name }}">{% include icon.html name="email" %}</a>{% endif %}
+      {% if p.github %}<a href="https://github.com/{{ p.github }}" title="GitHub" aria-label="{{ p.name }} on GitHub">{% include icon.html name="github" %}</a>{% endif %}
+      {% if p.bluesky %}<a href="https://bsky.app/profile/{{ p.bluesky }}" title="Bluesky" aria-label="{{ p.name }} on Bluesky">{% include icon.html name="bluesky" %}</a>{% endif %}
+      {% if p.cv %}<a href="{{ p.cv | relative_url }}" title="CV" aria-label="CV for {{ p.name }}">{% include icon.html name="cv" %}</a>{% endif %}
+      {% if p.website %}<a href="{{ p.website }}" title="Website" aria-label="Website for {{ p.name }}">{% include icon.html name="website" %}</a>{% endif %}
+    </p>
+  </div>
+</article>

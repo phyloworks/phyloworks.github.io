@@ -1,0 +1,26 @@
+# The menu bar at the top of every page.
+# Add, remove, or reorder lines here and every page updates.
+#   title: text shown in the menu
+#   url:   page address (starting with /), or a full web address
+#   children: makes a dropdown; inside it, "header:" adds a small label
+
+main:
+  - title: Home
+    url: /
+  - title: Research
+    url: /research.html
+  - title: People
+    url: /people.html
+  - title: Publications
+    url: /publications.html
+  - title: Software
+    url: /software.html
+  - title: Join the Lab
+    url: /resources/join.html
+
+# Links shown in the footer under "Elsewhere"
+external:
+  - title: EEOB
+    url: http://www.eeob.iastate.edu/
+  - title: ISU
+    url: http://www.iastate.edu/

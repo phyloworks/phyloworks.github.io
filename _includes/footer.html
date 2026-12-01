@@ -1,0 +1,27 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-title">Heath Lab</p>
+      <p>Statistical &amp; Computational Phylogenetics<br>
+      Ecology, Evolution, &amp; Organismal Biology<br>
+      Iowa State University</p>
+    </div>
+    <div>
+      <p class="footer-title">Elsewhere</p>
+      <ul>
+      {% for item in site.data.navigation.external %}
+        <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+      {% endfor %}
+        <li><a href="{{ site.google_scholar }}">Google Scholar</a></li>
+        <li><a href="https://github.com/phyloworks">GitHub</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-title">About this site</p>
+      <p>Built with <a href="https://jekyllrb.com/">Jekyll</a> and hosted by <a href="https://pages.github.com/">GitHub Pages</a>
+      (<a href="{{ site.repo }}">source</a>).
+      Except where otherwise noted, content is licensed under a
+      <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">CC BY 4.0 License</a>.</p>
+    </div>
+  </div>
+</footer>
