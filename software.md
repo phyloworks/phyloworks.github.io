@@ -18,12 +18,11 @@ RevBayes is a collaboratively developed, open-source software project for phylog
 
 ## paleobuddy
 
-**CRAN:** [cran.r-project.org/package=paleobuddy](https://CRAN.R-project.org/package=paleobuddy)  
 **Source code:** [github.com/brpetrucci/paleobuddy](https://github.com/brpetrucci/paleobuddy)
 
 paleobuddy is an R package for simulating species diversification, fossil records, and phylogenetic trees under flexible birth-death models.
 
-**Citation:** do Rosario Petrucci, Januario, Quental. 2025. paleobuddy: Simulating Diversification Dynamics. R package version 1.1.0. [doi:10.32614/CRAN.package.paleobuddy](https://doi.org/10.32614/CRAN.package.paleobuddy)
+**Citation:** do Rosario Petrucci, Januario, Quental. 2022. paleobuddy: An R package for flexible simulations of diversification and fossil sampling. *Methods in Ecology and Evolution* 13:2692-2698. [doi:10.1111/2041-210X.13996](https://doi.org/10.1111/2041-210X.13996)
 
 ## SiPhyNetwork
 
