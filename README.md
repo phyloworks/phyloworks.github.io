@@ -1,7 +1,6 @@
 # Heath Lab website v2
 
-A Jekyll version of [phyloworks.org](http://phyloworks.org). Same pages and the same URLs,
-but you edit text files and short lists instead of HTML.
+A Jekyll version of [phyloworks.org](http://phyloworks.org). 
 
 ## Where things live
 
